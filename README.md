@@ -17,9 +17,7 @@ arrêt gracieux, sondes de vie et Infrastructure-as-Code Terraform à 100 %.
 | **Région par défaut** | `europe-west9` (Paris) |
 
 > Exemple de facture produite par le worker : [`docs/exemple-facture.pdf`](docs/exemple-facture.pdf)
-
 ---
-
 ## 1. Ce que fait le système
 
 1. Le **simulateur** (`tools/event_generator.py`) publie de vrais messages `order.created` sur le sujet Pub/Sub `orders-events`.
